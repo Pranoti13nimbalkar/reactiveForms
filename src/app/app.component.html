@@ -22,10 +22,11 @@
               </mat-form-field></td>
            </table>
             <table><tr>
-              <td><button mat-raised-button color="primary" class="btn-block">signUp</button></td>
+              <td><button [disabled]="signUpForm.invalid" mat-raised-button color="primary" class="btn-block">signUp</button></td>
             </tr></table>
         </form>
         </div>
+        <p>{{signUpForm.value | json}}</p>
       </div>
     </div>
   </div>
